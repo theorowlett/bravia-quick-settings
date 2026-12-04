@@ -1,0 +1,9 @@
+# Holds the TV's address and pre-shared key
+.env
+
+# Built shortcuts contain the key too
+build/
+*.shortcut
+
+__pycache__/
+.DS_Store
